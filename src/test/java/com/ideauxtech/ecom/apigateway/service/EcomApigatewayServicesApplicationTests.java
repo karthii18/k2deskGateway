@@ -1,10 +1,10 @@
-package com.ideauxtech.hms.apigateway.service;
+package com.ideauxtech.ecom.apigateway.service;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class HmsApigatewayServicesApplicationTests {
+class EcomApigatewayServicesApplicationTests {
 
 	@Test
 	void contextLoads() {
